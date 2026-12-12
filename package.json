@@ -6,7 +6,7 @@
   "type": "module",
   "description": "Web UI of Ferrocine: browse the libraries and play media",
   "engines": {
-    "node": ">=26.14.0"
+    "node": ">=26.15.0"
   },
   "scripts": {
     "dev": "vite",
@@ -20,7 +20,7 @@
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
   },
   "dependencies": {
-    "hls.js": "^1.7.4",
+    "hls.js": "^1.7.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -32,13 +32,13 @@
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.74.0",
-    "vite": "^8.4.1"
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2"
   }
 }
