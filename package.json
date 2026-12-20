@@ -6,7 +6,7 @@
   "type": "module",
   "description": "Web UI of Ferrocine: browse the libraries and play media",
   "engines": {
-    "node": ">=26.15.0"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "dev": "vite",
